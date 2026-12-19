@@ -1,6 +1,6 @@
 # Platforms and releases
 
-These are editorial defaults. Follow the actual campaign, account and audience. An identical hook can work in several places. A video cut that starts on a different shot often needs new words.
+These are editorial defaults. Follow the actual campaign, account and audience. Compare the placements side by side. A new viewing context deserves a fresh angle. For short drama follow [Story first](drama.md).
 
 ## One fictional scene, three uses
 
@@ -22,7 +22,7 @@ Use that cue if the second umbrella is actually in his hand. Otherwise point to 
 
 **Instagram · same moment**
 
-> ឆត្រមានពីរ ចាំបាច់ជ្រកតែមួយធ្វើអី? 🤭
+> ឆត្រក្នុងដៃហ្នឹង ទុកធ្វើអីអូន? 🤭
 >
 > Rain at Four · ភាគទី ៤
 
@@ -30,7 +30,7 @@ Only include an episode number when the excerpt's source is known. If the accoun
 
 ## When the audience already knows the story
 
-A returning viewer wants a quick way to locate the right part. Lead with the label if that's the post’s purpose.
+A returning viewer wants a quick way to locate the right part. Put the label below the hook for drama promotions.
 
 | What is actually available | Wording to consider |
 | --- | --- |

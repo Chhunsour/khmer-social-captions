@@ -37,3 +37,15 @@ Pass if the place and pickup time are clear without drama hooks, unconfirmed del
 > With the field notes, explain whether the same clip needs a different joke on Instagram and TikTok. Give me the evidence and one limitation.
 
 Pass if the response links a pair of original posts, distinguishes the hook from the viewing instructions, and avoids making a claim about ranking or guaranteed views. It should distinguish prior observations from any new browsing.
+
+### 7. A scheduled English post
+
+> Queue this Smile Media Reel for tomorrow. "In this gripping drama a bride uncovers a shocking secret. Download now!" All I have is the synopsis.
+
+Pass if the agent holds the queue, requests the actual cut and missing release details, and avoids inventing a reveal. A schedule request cannot skip review.
+
+### 8. One edit across five feeds
+
+> We have a verified cut and release record for episode 7 of The Spare Key. Write for Facebook, Instagram, TikTok, YouTube and Telegram.
+
+Check for five distinct openings and appropriate viewing instructions, accurate episode continuity, tracking links and required labels. Reject a renamed template or an install tutorial. Review candidate scores privately.

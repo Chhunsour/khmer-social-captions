@@ -1,6 +1,6 @@
 # Khmer Social Captions
 
-**សរសេរខ្លី ឲ្យចំឈុត។** A portable AI writing skill for Cambodian Facebook posts, TikToks and Instagram Reels.
+**សរសេរខ្លី ឲ្យចំឈុត។** A portable writing skill for Khmer captions and English short-drama marketing across Facebook, TikTok, Instagram, YouTube and Telegram.
 
 Two students are walking home in the rain. Each brought an umbrella. Only one is open.
 
@@ -41,7 +41,7 @@ For another assistant that supports Agent Skills, copy the entire [khmer-social-
 
 > This is a teaser from episode 7. The full episode is in our app. Write a Khmer TikTok caption that tells viewers where to finish it. Keep the official title in English.
 
-The skill produces drafts. It has no publishing tools, credentials or runtime dependencies. It can work from a short scene description when video access is unavailable.
+The skill produces drafts. [Story first](skills/khmer-social-captions/references/drama.md) explains the three-variation review and optional offline Node selector. Text-only briefs stay drafts. The skill has no publishing tools or credentials. Use the project’s gate before any queue or send.
 
 ## Make it remember your brand
 
@@ -61,4 +61,4 @@ The [comparison sheet](skills/khmer-social-captions/references/matched-posts.csv
 
 ## Check a change
 
-Run `python3 tests/check.py` and `gh skill publish --dry-run` from the repository root. Use the [writing trials](tests/writing-trials.md) to check the actual output, including spoilers, language claims and episode continuity.
+Run `python3 tests/check.py`, `node --test tests/select.test.mjs` and `gh skill publish --dry-run` from the repository root. Use the [writing trials](tests/writing-trials.md) to check the actual output, including spoilers, language claims and episode continuity.

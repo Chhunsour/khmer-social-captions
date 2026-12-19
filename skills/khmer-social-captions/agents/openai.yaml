@@ -1,4 +1,7 @@
 interface:
   display_name: "Khmer Social Captions"
-  short_description: "Write Cambodian captions for Facebook, TikTok and Instagram"
+  short_description: "Khmer captions and English short-drama story review"
   default_prompt: "Use $khmer-social-captions to turn this clip into a natural Khmer caption with a clear reason to watch."
+
+policy:
+  allow_implicit_invocation: true
